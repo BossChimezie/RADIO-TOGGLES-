@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urban Runner X - Run Your World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <div class="card">
+   <!-- RADIO TOGGLES FOR COLOR - Must be before images --> 
+   <input type="radio" name="color" id="red" checked>
+   <input type="radio" name="color" id="black">
+   <input type="radio" name="color" id="white">
+   
+   <!-- PRODUCT IMAGES -->
+   <div class="image-box">
+     <img class="img-red" src="./Red.jpg" alt="Red Sneaker" />
+     
+     <img class="img-white" src="./White.jpg" alt="White Sneaker" />
+     
+     <img class="img-black" src="./Black.jpg" alt="Black" />
+     
+     <span class="badge">NEW</span>
+   </div>
+   
+   <!-- PRODUCT INFO -->
+   <div class="info">
+     <h1>Urban Runner X</h1>
+     <p class="tagline">Run Your World.</p>
+     <p class="stars">⭐⭐⭐⭐⭐ 4.9 (2,300 Reviews)</p>
+     <p class="desc">Built for speed, comfort, and style. Lightweight sole, breathable mesh, and bold design for running, gym and everyday street wear.</p>
+     
+     <!-- COLOR SELECTOR -->
+     <p class="label">Color:</p>
+     <div class="colors">
+       <label for="red" class="color-dot red-dot"></label>
+       <label for="black" class="color-dot black-dot"></label>
+       <label for="white" class="color-dot white-dot"></label>
+       </div>
+     
+     <!-- S9ZE SELECTOR -->
+     <p class="label">Size:</p>
+     <div class="sizes">
+       <input type="radio" name="size" id="s40" checked>
+       <label for="s40">40</label>
+      
+      <input type="radio" name="size" id="s41"> 
+      <label for="s41">41</label>
+       
+       <input type="radio" name="size" id="s42"> 
+      <label for="s42">42</label>
+      
+      <input type="radio" name="size" id="s43"> 
+      <label for="s43">43</label>
+     </div>
+     
+     <div class="price-row">
+       <h2 class="price">₦85,000</h2>
+       <p class="old-price">₦110,000</p>
+     </div>
+     
+     <button class="buy-btn">Add to Cart</button>
+     
+     <button class="buy-btn outline">Buy Now</button>
+     
+     <ul class="features">
+       <li>● Lightweight & Breathable</li>
+       <li>● Soft Cushion Sole</li>
+       <li>● Strong Grip</li>
+     </ul>
+   </div>
+  </div>
+  
+</body>
+
+</html>

@@ -1,0 +1,223 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: Arial, sans-serif;
+}
+
+body{
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* HIDE THE RADIO BUTTONS */
+input[type="radio"]{
+  display: none;
+}
+
+.card{
+  background: white;
+  max-width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+  
+  
+  .image-box{
+    position: relative;
+    background: ffe8e8;
+    min-height: 400px;
+    overflow: hidden;
+  }
+  
+  
+  .image-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+    transition: transform 0.5s ease;
+  }
+  
+  .image-box:hover img{
+    transform: scale(1.05);
+  }
+  
+  /* RADIO TOGGLE LOGIC - Show
+  image when color is checked */
+body:has(#red:checked) .img-red{
+  display: block;
+}
+body:has(#black:checked) .img-black{
+  display: block;
+}
+body:has(#white:checked) .img-white{
+  display: block;
+}
+  
+  
+  .badge{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff3b30;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+  }
+  
+  .info{
+    padding: 30px;
+  }
+  
+  .info h1{
+    font-size: 32px;
+    color: #111;
+  }
+  
+  .tagline{
+    color: #ff3b30;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  
+  .star{
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  
+  .desc{
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  
+  .label{
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+  }
+  
+  /* COLOR DOTS*/
+  .colors{
+    display: flex;
+    gap: 10px;
+  }
+  
+  
+  .color-dot{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: 0.3s;
+  }
+  
+  .red-dot{ background: #e63946;
+  }
+  .black-dot{background: #111;
+  }
+  .white-dot{ background: white; border: 1px solid #ccc;}
+  
+  /* Selected color gets a ring */
+  body:has(#red:checked) .red-dot,
+body:has(#black:checked) .black-dot,
+body:has(#white:checked) .white-dot{
+  border-color: #ff3b30;
+  transform: scale(1.1);
+}
+  
+  /* SIZES */
+  .sizes{
+    display: flex;
+    gap: 10px;
+  }
+  
+  .sizes label{
+    border: 2px solid #ddd;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+  }
+  
+  .sizes input:checked + label{
+    background: #111;
+    color: white;
+    border-color: #111;
+  }
+  
+  .price-row{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  
+  .old-price{
+    color: #999;
+    text-decoration: line-through;
+  }
+  
+  .price{
+    font-size: 28px;
+     color: #111;
+  }
+  
+  .buy-btn{
+    padding: 14px;
+    width: 100%;
+    background: #ff3b30;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: 0.3s;
+  }
+  
+  .buy-btn:hover{
+    background: #d92d23;
+    transform: translate(-2px);
+  }
+  
+  .buy-btn.outline{
+    background: white;
+    color: #111;
+    border: 2px solid #111;
+    margin-bottom: 30px;
+  }
+  
+  .features{
+    list-style: none;
+    margin-top: 0px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  
+  .features li{
+    margin-bottom: 8px;
+  }
+  
+  /* MOBILE */
+  @media (max-width: 650px){
+    .card{
+      grid-template-columns: 1fr;
+    }
+    .image-box{
+      min-height: 280px;
+    }
+  }
+    
